@@ -84,9 +84,25 @@ Contributed to frontend development and system analysis for enterprise and AI-su
 
 ### 📊 GitHub Activity
 
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=deniz244&show_icons=true&hide_border=true&include_all_commits=true" alt="Deniz's GitHub statistics" /> </p>
+### 📊 GitHub Activity
 
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=deniz244&layout=compact&hide_border=true" alt="Deniz's most used languages" /> </p>
+<p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=deniz244&theme=default"
+    alt="Deniz's GitHub profile summary"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=deniz244&theme=default"
+    alt="Repositories per language"
+  />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=deniz244&theme=default"
+    alt="Most committed languages"
+  />
+</p>
 
 ---
 
