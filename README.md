@@ -98,11 +98,11 @@ Contributed to frontend development and system analysis for enterprise and AI-su
     <img
       src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=deniz244&theme=default"
       alt="Deniz's GitHub profile details"
-      width="100%"
+      width="600"
     />
   </picture>
 
-  <br />
+  <br /><br />
 
   <picture>
     <source
@@ -116,7 +116,7 @@ Contributed to frontend development and system analysis for enterprise and AI-su
     <img
       src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=deniz244&theme=default"
       alt="Top languages by repository"
-      width="49%"
+      width="298"
     />
   </picture>
 
@@ -132,7 +132,7 @@ Contributed to frontend development and system analysis for enterprise and AI-su
     <img
       src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=deniz244&theme=default"
       alt="Top languages by commit"
-      width="49%"
+      width="298"
     />
   </picture>
 
