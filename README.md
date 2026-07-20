@@ -101,9 +101,3 @@ Contributed to frontend development and system analysis for enterprise and AI-su
     alt="Most committed languages"
   />
 </p>
-
----
-
-<p align="center">
-  <em>Building practical, user-focused software one project at a time.</em>
-</p>
