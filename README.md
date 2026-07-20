@@ -1,30 +1,105 @@
-### Hi there 👋 
-- 🌱 I’m currently learning frontend + backend development and cloud computing
+<h1 align="center">Hi, I'm Deniz 👋</h1>
+
+<h3 align="center">
+  Software Engineer • Frontend-Focused Full-Stack Developer
+</h3>
+
+<p align="center">
+  I build responsive user interfaces and integrate them with reliable backend services.
+  <br />
+  Interested in full-stack development, artificial intelligence and cloud technologies.
+</p>
 
 ---
 
-### :hammer_and_wrench: Languages and Tools :
+### 👩‍💻 About Me
 
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/spring/spring-original-wordmark.svg" title="Spring" alt="Spring" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/materialui/materialui-original.svg" title="Material UI" alt="Material UI" width="40" height="40"/>&nbsp
-  <img src="https://github.com/devicons/devicon/blob/master/icons/redux/redux-original.svg" title="Redux" alt="Redux " width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" title="NodeJS" alt="NodeJS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/>
+* 💻 Working as a **Software Engineer**, primarily focused on frontend development
+* ⚛️ Building user interfaces with **React.js, Material UI and Redux**
+* ☕ Integrating frontend applications with **Java and Spring Boot** services
+* 🗄️ Working with **PostgreSQL, REST APIs and JWT-based authentication**
+* 🤖 Experienced in AI-supported software projects and reinforcement learning studies
+* 📐 Familiar with requirements analysis, UML, use cases and interface prototyping
+* 🌱 Currently improving my knowledge of **full-stack development and cloud computing**
+* 🎮 Previously developed an award-winning 3D driving simulation using Unity and Blender
+
+---
+
+### 🛠️ Languages and Tools
+
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" title="Java" alt="Java" width="45" height="45"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="45" height="45"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" title="React" alt="React" width="45" height="45"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg" title="Redux" alt="Redux" width="45" height="45"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/materialui/materialui-original.svg" title="Material UI" alt="Material UI" width="45" height="45"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" title="Spring Boot" alt="Spring Boot" width="45" height="45"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" title="Node.js" alt="Node.js" width="45" height="45"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="45" height="45"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" title="HTML5" alt="HTML5" width="45" height="45"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" title="CSS3" alt="CSS3" width="45" height="45"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" title="Git" alt="Git" width="45" height="45"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" title="GitHub" alt="GitHub" width="45" height="45"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg" title="Unity" alt="Unity" width="45" height="45"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg" title="Blender" alt="Blender" width="45" height="45"/>
 </div>
 
-<!-- 
-- 👯 I’m looking to collaborate on ...
-- 📫 How to reach me: ...
-- 🔭 I’m currently working on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ... 
--->
-  
+---
+
+### 🚀 What I Work On
+
+```text
+Frontend Development    React, Material UI, Redux
+Backend Integration     Java, Spring Boot, REST APIs
+Database                PostgreSQL
+Authentication          JWT
+Software Analysis       UML, Use Cases, Requirements Analysis
+Other Interests         Artificial Intelligence, Cloud Computing
+```
+
+---
+
+### 📌 Featured Work
+
+#### 🚗 3D Driving Simulation
+
+A team-based graduation project developed with **Unity and Blender**.
+
+* Created 3D models and driving environments
+* Contributed to scenario design and Unity implementation
+* Designed driving exercises such as parallel and L-shaped parking
+* Awarded **first place** among graduation projects
+
+#### 🖥️ Enterprise Web Applications
+
+Contributed to frontend development and system analysis for enterprise and AI-supported software projects.
+
+* Developed reusable React and Material UI components
+* Built dashboards, forms, map interfaces and authentication screens
+* Integrated frontend applications with Spring Boot services
+* Participated in requirements meetings and technical documentation
+* Worked with Git branches, pull requests, merges and collaborative workflows
+
+---
+
+### 📊 GitHub Activity
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true"
+    alt="Deniz's GitHub statistics"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true"
+    alt="Most used languages"
+  />
+</p>
+
+---
+
+<p align="center">
+  <em>Building practical, user-focused software one project at a time.</em>
+</p>
