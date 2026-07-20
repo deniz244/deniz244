@@ -84,20 +84,58 @@ Contributed to frontend development and system analysis for enterprise and AI-su
 
 ### 📊 GitHub Activity
 
-<p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=deniz244&theme=default"
-    alt="Deniz's GitHub profile summary"
-  />
-</p>
+<div align="center">
 
-<p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=deniz244&theme=default"
-    alt="Repositories per language"
-  />
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=deniz244&theme=default"
-    alt="Most committed languages"
-  />
-</p>
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=deniz244&theme=github_dark"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=deniz244&theme=default"
+    />
+    <img
+      src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=deniz244&theme=default"
+      alt="Deniz's GitHub profile details"
+      width="100%"
+    />
+  </picture>
+
+  <br />
+
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=deniz244&theme=github_dark"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=deniz244&theme=default"
+    />
+    <img
+      src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=deniz244&theme=default"
+      alt="Top languages by repository"
+      width="49%"
+    />
+  </picture>
+
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=deniz244&theme=github_dark"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=deniz244&theme=default"
+    />
+    <img
+      src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=deniz244&theme=default"
+      alt="Top languages by commit"
+      width="49%"
+    />
+  </picture>
+
+</div>
+
+---
