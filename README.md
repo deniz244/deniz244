@@ -86,14 +86,14 @@ Contributed to frontend development and system analysis for enterprise and AI-su
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true"
+    src="https://github-readme-stats.vercel.app/api?username=deniz244&show_icons=true&hide_border=true"
     alt="Deniz's GitHub statistics"
   />
 </p>
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=deniz244&layout=compact&hide_border=true"
     alt="Most used languages"
   />
 </p>
