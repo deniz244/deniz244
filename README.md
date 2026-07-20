@@ -84,8 +84,6 @@ Contributed to frontend development and system analysis for enterprise and AI-su
 
 ### 📊 GitHub Activity
 
-### 📊 GitHub Activity
-
 <p align="center">
   <img
     src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=deniz244&theme=default"
