@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Deniz 👋</h1>
 
 <h3 align="center">
-  Software Engineer • Frontend-Focused Full-Stack Developer
+  Software Engineer • Full-Stack Developer
 </h3>
 
 <p align="center">
